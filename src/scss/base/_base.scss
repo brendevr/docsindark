@@ -327,7 +327,9 @@ textarea.docs-search-bar-input.goog-textarea,
 .chapters-in-cslv .docs-grille-version-history .docs-revisions-authorwidget-hat,
 .docs-grille-gm3 .docs-chat-message-tooltip-content,
 .docs-material-button-content, .waffle-datavalidation-edit-pill-range-label, .waffle-datavalidation-edit-pill-section-header,
-.waffle-inline-assistant-sidebar-insights-body, .waffle-inline-assistant-sidebar-empty-message {
+.waffle-inline-assistant-sidebar-insights-body, .waffle-inline-assistant-sidebar-empty-message,
+.waffle-function-autocomplete-row-description,
+.cell-input .default-formula-text-color:not(.match-paren) {
     color: var(--primary-text-color);
 }
 
@@ -342,7 +344,8 @@ textarea.docs-search-bar-input.goog-textarea,
 .waffle-named-formulas-sidebar-create-step-a-argument-names-field-message,
 .trix-data-prep-insight-row *,
 .waffle-datavalidation-view-pill-range,
-.appsElementsCollapsibleListItemContentSection * {
+.appsElementsCollapsibleListItemContentSection *,
+.waffle-unified-formula-help-title-container * {
     color: var(--primary-text-color) !important;
 }
 
@@ -633,6 +636,10 @@ a:link,
     color: var(--sheets-blue-text) !important;
 }
 
+.formula-content .number {
+    color: #6fbbff;
+}
+
 ////////////////////////////////////
 // COLOR: HOVER ACCENT TEXT COLOR //
 ////////////////////////////////////
@@ -833,7 +840,11 @@ div[style="background: #F0F6FF; border: 1px solid black; margin-top: 35px; paddi
 .document-details-bubble-container,
 .docs-grille-gm3 .docs-toolbar-more-toolbar, .docs-grille-gm3 .trix-palette,
 .docs-material #docs-script-button-bar .jfk-button,
-.javascriptMaterialdesignGm3WizListShared-list-item {
+.javascriptMaterialdesignGm3WizListShared-list-item,
+.waffle-formula-autocomplete-renderer .waffle-ac-row,
+.waffle-unified-formula-help-title-container,
+.waffle-unified-formula-help-main-content-container,
+.waffle-input-box-decorator {
     background-color: var(--secondary-background-color);
 }
 
@@ -1004,7 +1015,8 @@ div[style="background: #F0F6FF; border: 1px solid black; margin-top: 35px; paddi
 .docs-material #docs-script-button-bar .jfk-button.jfk-button-checked,
 .jfk-textinput,
 .waffle-range-selection-container,
-.waffle-data-validation-auto-complete-row-active {
+.waffle-data-validation-auto-complete-row-active,
+.waffle-formula-autocomplete-renderer .waffle-ac-row.active {
     background-color: var(--tertiary-background-color);
 }
 
@@ -1793,7 +1805,8 @@ textarea.docs-search-bar-input.goog-textarea,
 .docs-grille-gm3.docs-gm
     .docos-emoji-reaction-doco-view.docos-anchoreddocoview:hover,
 .docs-gm3-icon-button,
-.aiBlockMenuBarBubbleContainer {
+.aiBlockMenuBarBubbleContainer,
+.waffle-unified-formula-help-wrapper {
     background: none;
 }
 
@@ -2472,7 +2485,9 @@ img.docs-generativeai-onboarding-dialog-image,
     border-top: 1px solid var(--tertiary-background-color);
 }
 
-.icon-20X20.docs-icon {
+.icon-20X20.docs-icon,
+.annotation-attribution-error span,
+#waffle-rich-text-editor .default-formula-text-color {
     color: black;
 }
 
