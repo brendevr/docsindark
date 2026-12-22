@@ -792,6 +792,26 @@ div[style="background: #F0F6FF; border: 1px solid black; margin-top: 35px; paddi
     background: var(--secondary-background-color) !important;
 }
 
+.waffle-dropdown-chip,
+.kix-dropdown-item-selection-button-display-value-container {
+    --gm3-sys-color-on-surface: initial;
+    color: var(--gm3-sys-color-on-surface, #1f1f1f);
+}
+
+.waffle-dropdown-chip {
+    filter: var(--DocsInDark_spreadsheetInvert);
+}
+
+.kix-dropdown-item-selection-button-display-value-container {
+    filter: var(--DocsInDark_documentInvert);
+}
+
+html.DocsInDark_dropdownChipInvertDisabled .waffle-dropdown-chip,
+html.DocsInDark_dropdownChipInvertDisabled
+    .kix-dropdown-item-selection-button-display-value-container {
+    filter: none;
+}
+
 .kix-citations-sidebar-titlebar,
 .kix-citations-sidebar,
 .kix-citations-create-view-search, .kix-citations-create-view-top, .kix-citations-list-view-top,
@@ -2471,8 +2491,7 @@ img.docs-generativeai-onboarding-dialog-image,
 
 .waffle-named-formulas-expandable-input,
 .waffle-named-formulas-formula-definition-input,
-.waffle-named-formulas-sidebar-argument-chip-content,
-.waffle-dropdown-chip {
+.waffle-named-formulas-sidebar-argument-chip-content {
     filter: invert(1) hue-rotate(180deg) !important;
 }
 

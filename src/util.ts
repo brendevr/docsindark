@@ -168,6 +168,7 @@ async function getExtensionData(): Promise<ExtensionData> {
         "doc_bg",
         "custom_bg",
         "show_border",
+        "invert_dropdown_chips",
         "accent_color",
         "button_options",
         "invert_enabled",

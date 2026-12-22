@@ -99,6 +99,11 @@ class DocsInDark {
             this.extensionData.show_border = data.show_border;
         }
 
+        if (data.invert_dropdown_chips !== undefined) {
+            this.extensionData.invert_dropdown_chips =
+                data.invert_dropdown_chips;
+        }
+
         // Uncomment to always show the update notification
         if (data.version !== undefined) {
             this.extensionData.version = data.version;
@@ -309,6 +314,18 @@ class DocsInDark {
             this.extensionData.show_border = changes.show_border.newValue;
         }
 
+        ///////////////////////////
+        // INVERT DROPDOWN CHIPS //
+        ///////////////////////////
+
+        if (
+            changes.invert_dropdown_chips !== undefined &&
+            changes.invert_dropdown_chips.newValue !== undefined
+        ) {
+            this.extensionData.invert_dropdown_chips =
+                changes.invert_dropdown_chips.newValue;
+        }
+
         this.updateExtension();
     };
 
@@ -363,6 +380,7 @@ class DocsInDark {
         this.updateSpreadsheetInvert();
         this.updateDocumentBorder();
         this.updateAccentColor();
+        this.updateDropdownChipInvert();
         this.updateButton();
     }
 
@@ -560,6 +578,14 @@ class DocsInDark {
         document.body.prepend(button);
 
         return button;
+    }
+
+    private updateDropdownChipInvert() {
+        if (this.extensionData.invert_dropdown_chips) {
+            removeClassFromHTML("dropdownChipInvertDisabled");
+        } else {
+            addClassToHTML("dropdownChipInvertDisabled");
+        }
     }
 
     private updateButton() {

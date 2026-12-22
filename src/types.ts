@@ -91,6 +91,8 @@ type ExtensionData = {
     accent_color: AccentColorOptions;
     button_options: ButtonOptions;
 
+    invert_dropdown_chips: boolean;
+
     version: VersionInfo;
 
     // Deprecated fields

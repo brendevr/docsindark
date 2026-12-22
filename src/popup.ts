@@ -441,6 +441,25 @@ class ButtonComponent extends StateSubscriber {
     }
 }
 
+class DropdownChipInvertComponent extends StateSubscriber {
+    private invertDropdownChipsCheckbox = document.querySelector(
+        "#invertDropdownChips"
+    ) as HTMLInputElement;
+
+    initialize() {
+        this.invertDropdownChipsCheckbox.addEventListener("click", () => {
+            this.state.setData({
+                invert_dropdown_chips: this.invertDropdownChipsCheckbox.checked,
+            });
+        });
+    }
+
+    update(newData: ExtensionData): void {
+        this.invertDropdownChipsCheckbox.checked =
+            newData.invert_dropdown_chips;
+    }
+}
+
 class TipComponent {
     private tipButton = document.querySelector("#tipButton") as HTMLDivElement;
     private tipContainer = document.querySelector(
@@ -594,6 +613,8 @@ class Popup extends PopupState {
         new DocumentBackgroundComponent(this);
     private borderComponent: BorderComponent = new BorderComponent(this);
     private buttonComponent: ButtonComponent = new ButtonComponent(this);
+    private dropdownChipInvertComponent: DropdownChipInvertComponent =
+        new DropdownChipInvertComponent(this);
     private tipComponent: TipComponent = new TipComponent();
     private invertComponent: InvertComponent = new InvertComponent(this);
     private versionComponent: VersionComponent = new VersionComponent();
@@ -618,6 +639,7 @@ class Popup extends PopupState {
         this.documentBackgroundComponent.initialize();
         this.borderComponent.initialize();
         this.buttonComponent.initialize();
+        this.dropdownChipInvertComponent.initialize();
         this.tipComponent.initialize();
         this.invertComponent.initialize();
         this.versionComponent.initialize();

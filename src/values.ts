@@ -93,6 +93,10 @@ const buttonPosition = {
     raised: "4.75rem",
 };
 
+const dropdownChipInvert = {
+    disabled: "none",
+};
+
 const defaultExtensionData: ExtensionData = {
     mode: ExtensionMode.Dark,
 
@@ -114,6 +118,8 @@ const defaultExtensionData: ExtensionData = {
 
     show_border: true,
 
+    invert_dropdown_chips: true,
+
     version: {
         last_version: "",
     },
@@ -130,6 +136,7 @@ export {
     spreadsheetInvertMidnight,
     documentBorder,
     buttonPosition,
+    dropdownChipInvert,
     themeClasses,
     enabledClass,
     defaultExtensionData,
